@@ -21,6 +21,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**portfolio**](https://github.com/raj33jnv/portfolio) · [live](https://portfolio-kappa-flame-27.vercel.app) | My personal portfolio website | HTML, Tailwind CSS |
 | [**AR**](https://github.com/raj33jnv/AR) | SEO-optimized company website for AshvaGrow, with per-page metadata, structured data and a Markdown blog | Next.js 16, TypeScript, Tailwind CSS 4, Framer Motion |
 | [**CV**](https://github.com/raj33jnv/CV) · [live](https://raj33jnv.github.io/CV/) | Personal résumé website | HTML, CSS |
 | [**TinDog**](https://github.com/raj33jnv/TinDog) · [live](https://raj33jnv.github.io/TinDog/) | Responsive landing page for a dog-dating app | HTML, CSS, Bootstrap |
